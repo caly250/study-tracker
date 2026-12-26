@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#63C7BE</color>
+    <color name="primary_container">#174744</color>
+    <color name="on_primary">#062624</color>
+    <color name="on_primary_container">#C6F2EC</color>
+    <color name="bg">#0F1616</color>
+    <color name="surface">#182221</color>
+    <color name="surface_variant">#21302E</color>
+    <color name="text_primary">#E8F1F0</color>
+    <color name="text_secondary">#99AEAC</color>
+    <color name="divider">#273634</color>
+    <color name="status_completed">#4ADE80</color>
+    <color name="status_watching">#FBBF24</color>
+    <color name="status_not_started">#8CA09E</color>
+    <color name="status_unknown">#A78BFA</color>
+    <color name="danger">#EF5350</color>
+    <color name="card_accent_bg">#163331</color>
+</resources>

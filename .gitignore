@@ -1,0 +1,25 @@
+# Python / Desktop
+__pycache__/
+*.py[cod]
+*.log
+*.exe
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Android / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

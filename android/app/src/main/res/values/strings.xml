@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">网课追踪器</string>
+    <string name="permission_title">需要“所有文件访问权限”</string>
+    <string name="permission_desc">为了直接读取外接硬盘上的 mp4/flv 网课视频，并原地读写与电脑端互通的 video_progress.db 数据库，请开启所有文件访问权限。</string>
+    <string name="btn_grant_permission">前往授权</string>
+    <string name="no_drive_title">未检测到课程硬盘</string>
+    <string name="no_drive_desc">请通过 Type-C/OTG 连接 Study_1TB 硬盘，或点击下方手动选择课程目录。</string>
+</resources>
